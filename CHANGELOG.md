@@ -1,4 +1,23 @@
 <!-- header goes here -->
+## [0.8.1](https://github.com/kristof-mattei/hyper-unix-socket/compare/v0.8.0..v0.8.1) - 2026-12-05
+
+### 🐛 Bug Fixes
+
+- *(ci)* Switch to actionlint fork by [Kristof Mattei](https://github.com/kristof-mattei) ([`e669acc`](https://github.com/kristof-mattei/hyper-unix-socket/commit/e669acc6dcbba0980930f25e2926731b297a98ec))
+- *(ci)* Parallel upload by [Kristof Mattei](https://github.com/kristof-mattei) ([`af5bee5`](https://github.com/kristof-mattei/hyper-unix-socket/commit/af5bee55339d6671c66962c8910c75e3fccf477c))
+- *(ci)* Run the Codecov.io uploads in separate parallel blocks by [Kristof Mattei](https://github.com/kristof-mattei) ([`0a0d9b5`](https://github.com/kristof-mattei/hyper-unix-socket/commit/0a0d9b5dfde01bb8ee964edc04c734ca4309b68b))
+- *(ci)* Run the Codecov.io uploads in separate parallel blocks by [Kristof Mattei](https://github.com/kristof-mattei) ([`60adfde`](https://github.com/kristof-mattei/hyper-unix-socket/commit/60adfdecdd9495107682f6483b12eb4ccbe3538a))
+- Use a comma instead of a dash in the startup header by [Kristof Mattei](https://github.com/kristof-mattei) ([`f762952`](https://github.com/kristof-mattei/hyper-unix-socket/commit/f762952fdafa00f0a09d3e4f27b954da439436c0))
+- Clear actionlint exceptions by [Kristof Mattei](https://github.com/kristof-mattei) ([`8096d68`](https://github.com/kristof-mattei/hyper-unix-socket/commit/8096d686465dc00cb4c7f2fa47455d616afbe1cf))
+
+### ⚙️ Miscellaneous Tasks
+
+- Qlty.sh upload by [Kristof Mattei](https://github.com/kristof-mattei) ([`dd726ad`](https://github.com/kristof-mattei/hyper-unix-socket/commit/dd726ad1e17d620bc479742483c528b46055365d))
+- Set up mold, the toolchain and sccache in parallel by [Kristof Mattei](https://github.com/kristof-mattei) ([`e78f67d`](https://github.com/kristof-mattei/hyper-unix-socket/commit/e78f67df17a3d8a822f951eaa74e41ce94171bb7))
+- Set up mold, the toolchain and sccache in parallel by [Kristof Mattei](https://github.com/kristof-mattei) ([`b4b0af5`](https://github.com/kristof-mattei/hyper-unix-socket/commit/b4b0af5442b379ebaddb9a5eca15076bf84d47a4))
+- Run the setup steps of `deb-build` and `publish-crate` in parallel by [Kristof Mattei](https://github.com/kristof-mattei) ([`10d5fb5`](https://github.com/kristof-mattei/hyper-unix-socket/commit/10d5fb5bbe56911aea704d8fec285f2ce5d49b74))
+- Lock actions by [Kristof Mattei](https://github.com/kristof-mattei) ([`c1b5320`](https://github.com/kristof-mattei/hyper-unix-socket/commit/c1b53203d6d5f90e004b49b5172f674409d0b7f0))
+- Reword the `artipacked` ignore and zizmor token comments by [Kristof Mattei](https://github.com/kristof-mattei) ([`23ec59d`](https://github.com/kristof-mattei/hyper-unix-socket/commit/23ec59d54df5c7b9ff49dd4f4233803427b94d71))
 ## [0.8.0](https://github.com/kristof-mattei/hyper-unix-socket/compare/v0.7.0..v0.8.0) - 2026-11-08
 
 ### 🚀 Features
